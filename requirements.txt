@@ -1,0 +1,10 @@
+# GraftWhip runtime dependencies: none.
+#
+# graftwhip.py is a single file that imports only the Python standard library
+# (sys, os, datetime, math, textwrap, dataclasses, typing), so there is nothing
+# to install before using the tool.
+#
+# The test suite (test_graftwhip.py, pytest) and the offline self-test
+# (graftwhip_selftest.py) are the only things that need a package. pytest is
+# pinned here so a clean checkout reproduces the suite:
+pytest==8.3.4
